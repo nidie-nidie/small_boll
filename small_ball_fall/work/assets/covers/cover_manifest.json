@@ -1,0 +1,16 @@
+{
+  "covers": [
+    {"track_id":"circus_of_freaks","image_path":"work/assets/covers/circus_of_freaks.jpg","source_url":"https://raw.githubusercontent.com/0lhi/FreePD/stream/Comedy/Circus%20of%20Freaks.mp3","match_basis":"同曲 MP3 内嵌封面，专辑标签 Royalty Free"},
+    {"track_id":"dance_till_you_die","image_path":"work/assets/covers/dance_till_you_die.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/chiptunes/dance-till-you-die/","match_basis":"歌曲详情展示的 ChipTunes 专辑封面"},
+    {"track_id":"ffs_hurry_up","image_path":"work/assets/covers/ffs_hurry_up.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/retro-gamer-soundtrack/f-f-s-hurry-up/","match_basis":"歌曲详情展示的 Retro Gamer Soundtrack! 专辑封面"},
+    {"track_id":"floor_3","image_path":"work/assets/covers/floor_3.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-haunted-mansion/floor-3/","match_basis":"歌曲详情展示的 Gamer Soundtrack: Haunted Mansion 专辑封面"},
+    {"track_id":"game_over_2","image_path":"work/assets/covers/game_over_2.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-game-over/game-over-2-1/","match_basis":"歌曲详情展示的 Gamer Soundtrack: Game Over 专辑封面"},
+    {"track_id":"game_boi_3","image_path":"work/assets/covers/game_boi_3.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-game-boi/game-boi-3/","match_basis":"歌曲详情展示的 Gamer Soundtrack: Game BOI 专辑封面"},
+    {"track_id":"cave_3","image_path":"work/assets/covers/cave_3.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-caves/cave-3/","match_basis":"歌曲详情展示的 Gamer Soundtrack: Caves 专辑封面"},
+    {"track_id":"beginning_3","image_path":"work/assets/covers/beginning_3.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/gamer-soundtrack-beginnings/beginning-3/","match_basis":"歌曲详情展示的 Gamer Soundtrack : Beginnings 专辑封面"},
+    {"track_id":"funky_pop","image_path":"work/assets/covers/funky_pop.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/","match_basis":"歌曲详情展示的 Power Pop! 专辑封面"},
+    {"track_id":"hard_mode","image_path":"work/assets/covers/hard_mode.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/gamer-beats/hard-mode/","match_basis":"歌曲详情展示的 Gamer Beats! 专辑封面"},
+    {"track_id":"your_nature","image_path":"work/assets/covers/your_nature.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/mouth-music/your-nature/","match_basis":"歌曲详情展示的 type=track 曲目专属封面，所属专辑 Mouth Music"},
+    {"track_id":"bus_stop","image_path":"work/assets/covers/bus_stop.webp","source_url":"https://freemusicarchive.org/music/holiznacc0/city-slacker/bus-stop/","match_basis":"歌曲详情展示的 City Slacker 专辑封面"}
+  ]
+}

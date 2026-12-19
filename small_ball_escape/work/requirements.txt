@@ -1,0 +1,6 @@
+numpy>=1.19
+scipy>=1.5
+opencv-python>=4.5
+Pillow>=9.1
+imageio-ffmpeg>=0.4
+pymunk==6.6.0
